@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>????????????????? idk bro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #0f0f0f;
+            color: #e0e0e0;
+            min-height: 100vh;
+            padding: 60px 20px 100px;
+            line-height: 1.7;
+        }
+
+        .page {
+            max-width: 660px;
+            margin: 0 auto;
+        }
+
+        /* header */
+        header {
+            margin-bottom: 48px;
+        }
+
+        h1 {
+            font-size: clamp(48px, 10vw, 80px);
+            font-weight: 700;
+            letter-spacing: -2px;
+            color: #fff;
+            line-height: 1;
+        }
+
+        h1 span {
+            color: #666;
+        }
+
+        .subtitle {
+            margin-top: 10px;
+            font-size: 15px;
+            color: #555;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #222;
+            margin: 40px 0;
+        }
+
+        /* sections */
+        section {
+            margin-bottom: 40px;
+        }
+
+        .label {
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: #444;
+            margin-bottom: 12px;
+        }
+
+        p {
+            font-size: 15px;
+            color: #aaa;
+        }
+
+        /* specs grid */
+        .specs {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1px;
+            background: #1e1e1e;
+            border: 1px solid #1e1e1e;
+            margin-top: 4px;
+        }
+
+        .spec {
+            background: #0f0f0f;
+            padding: 16px 18px;
+        }
+
+        .spec .k {
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: #444;
+            margin-bottom: 4px;
+        }
+
+        .spec .v {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 14px;
+            color: #e0e0e0;
+        }
+
+        .spec .v.unknown {
+            color: #444;
+        }
+
+        /* lists */
+        ol {
+            padding-left: 0;
+            list-style: none;
+            counter-reset: items;
+            margin-top: 4px;
+        }
+
+        li {
+            counter-increment: items;
+            display: flex;
+            gap: 14px;
+            padding: 10px 0;
+            border-bottom: 1px solid #1a1a1a;
+            font-size: 15px;
+            color: #aaa;
+            align-items: baseline;
+        }
+
+        li:last-child { border-bottom: none; }
+
+        li::before {
+            content: counter(items);
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11px;
+            color: #333;
+            min-width: 18px;
+            padding-top: 2px;
+        }
+
+        .uh {
+            font-size: 13px;
+            color: #333;
+            padding: 6px 0;
+            font-style: italic;
+        }
+
+        @media (max-width: 480px) {
+            .specs { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+<div class="page">
+
+    <header>
+        <h1>middle<span>OS</span></h1>
+        <div class="subtitle">a fucked up ubuntu/kubuntu install</div>
+    </header>
+
+    <section>
+        <div class="label">what is this</div>
+        <p>im too broke for a """""""""""""""""""""""""""""""""""real"""""""""""""""""""""""""""""""""""" website with all of the https:// crap — http:// is still fine</p>
+    </section>
+
+    <section>
+        <p>so anyways its closer to kubuntu but you see, the people behind kubuntu... actually know what they were doing...</p>
+    </section>
+
+    <hr>
+
+    <section>
+        <div class="label">ohyeh! minimum specs</div>
+        <div class="specs">
+            <div class="spec"><div class="k">CPU</div><div class="v">intel celery from 2018</div></div>
+            <div class="spec"><div class="k">GPU</div><div class="v unknown">??????????? a GPU</div></div>
+            <div class="spec"><div class="k">RAM</div><div class="v unknown">????????????????????????????????????? idk</div></div>
+            <div class="spec"><div class="k">Storage</div><div class="v unknown">uhhhhhhhh idk (i never installed it fully)</div></div>
+        </div>
+    </section>
+
+    <hr>
+
+    <section>
+        <div class="label">built with</div>
+        <p>i used assgpt because its my first time using cubic and i dont have the attention span for reading stuff</p>
+    </section>
+
+    <hr>
+
+    <section>
+        <div class="label">oh right! tracking</div>
+        <p>we collect nothing because</p>
+        <ol>
+            <li>how bout them apple(s)</li>
+            <li>im too lazy to setup tracking servers</li>
+            <li>i have $0 in my bank</li>
+            <li>fuck eero's security</li>
+        </ol>
+    </section>
+
+    <hr>
+
+    <section>
+        <div class="label">also its for everyone from</div>
+        <ol>
+            <li>grandma looking up ai po- ke mon on facebook</li>
+            <li>grandpa... doing the same thing...</li>
+            <li>xxx_ttvtimmy_xxxh</li>
+        </ol>
+        <div class="uh">uh</div>
+        <ol start="4">
+            <li>anyone on r/linux or r/pcmasterrace (can you tell i dont use reddit?)</li>
+            <li>anyone on 4chan</li>
+            <li>billy watching ai skibidi toilet ai brainrot on roblox and tiktok</li>
+            <li>that one damn ai bro in every web dev/coding class (im sorry i didnt use claude kissmyass tier with a custom frontend from cursor/lovable with elon's ass)</li>
+        </ol>
+    </section>
+
+</div>
+</body>
+</html>
+<!-- i cant code shit on my own claude fix this -->
